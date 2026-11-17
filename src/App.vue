@@ -1,7 +1,12 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import Button from './components/ui/button/Button.vue';
+
+</script>
 
 <template>
     <div class="flex justify-center items-center w-full h-dvh">
-        <h1 class="text-2xl font-bold">Hello World</h1>
+        <Button>
+            Click Me
+        </Button>
     </div>
 </template>
