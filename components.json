@@ -14,10 +14,10 @@
   "rtl": false,
   "pointer": false,
   "aliases": {
-    "components": "@/components",
-    "utils": "@/lib/utils",
-    "ui": "@/components/ui",
-    "lib": "@/lib",
+    "components": "@/shared/components",
+    "utils": "@/shared/lib/utils",
+    "ui": "@/shared/components",
+    "lib": "@/shared/lib",
     "composables": "@/composables"
   },
   "registries": {}
