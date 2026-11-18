@@ -4,7 +4,7 @@ const routes: RouteRecordRaw[] = [
   {
     path: "/",
     name: "home",
-    component: () => import("@/modules/landing/pages/Home.vue"),
+    component: () => import("@/modules/marketing/pages/Home.vue"),
   },
 ];
 

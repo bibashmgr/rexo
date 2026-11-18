@@ -21,6 +21,9 @@ const props = withDefaults(defineProps<Props>(), {
     data-slot="attachment-action"
     :variant="variant"
     :size="size"
+    :as="as"
+    :as-child="asChild"
+    :class="props.class"
   >
     <slot />
   </Button>
