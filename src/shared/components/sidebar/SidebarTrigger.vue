@@ -2,7 +2,7 @@
 import type { HTMLAttributes } from "vue"
 import { PanelLeft } from "@lucide/vue"
 import { cn } from "cn"
-import { Button } from '@/components/ui/button'
+import { Button } from '@/shared/components/button'
 import { useSidebar } from "./utils"
 
 const props = defineProps<{

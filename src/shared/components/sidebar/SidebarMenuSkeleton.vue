@@ -3,7 +3,7 @@ import type { HTMLAttributes } from "vue"
 import { cn } from "cn"
 import { useId } from "reka-ui"
 import { computed } from "vue"
-import { Skeleton } from '@/components/ui/skeleton'
+import { Skeleton } from '@/shared/components/skeleton'
 
 const props = defineProps<{
   showIcon?: boolean

@@ -3,7 +3,7 @@ import type { CollapsibleContentProps } from "reka-ui"
 import type { HTMLAttributes } from "vue"
 import { reactiveOmit } from "@vueuse/core"
 import { cn } from "cn"
-import { CollapsibleContent } from '@/components/ui/collapsible'
+import { CollapsibleContent } from '@/shared/components/collapsible'
 
 const props = defineProps<CollapsibleContentProps & { class?: HTMLAttributes["class"] }>()
 

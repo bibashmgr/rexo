@@ -5,7 +5,7 @@ import type { HTMLAttributes } from "vue"
 import { ChevronRightIcon } from "@lucide/vue"
 import { reactiveOmit } from "@vueuse/core"
 import { cn } from "cn"
-import { CollapsibleTrigger } from '@/components/ui/collapsible'
+import { CollapsibleTrigger } from '@/shared/components/collapsible'
 import TraceIcon from "./TraceIcon.vue"
 
 const props = defineProps<CollapsibleTriggerProps & { class?: HTMLAttributes["class"] }>()

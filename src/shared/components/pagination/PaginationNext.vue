@@ -1,12 +1,12 @@
 <script setup lang="ts">
 import type { PaginationNextProps } from "reka-ui"
 import type { HTMLAttributes } from "vue"
-import type { ButtonVariants } from '@/components/ui/button'
+import type { ButtonVariants } from '@/shared/components/button'
 import { ChevronRightIcon } from "@lucide/vue"
 import { reactiveOmit } from "@vueuse/core"
 import { cn } from "cn"
 import { PaginationNext, useForwardProps } from "reka-ui"
-import { buttonVariants } from '@/components/ui/button'
+import { buttonVariants } from '@/shared/components/button'
 
 const props = withDefaults(defineProps<PaginationNextProps & {
   size?: ButtonVariants["size"]

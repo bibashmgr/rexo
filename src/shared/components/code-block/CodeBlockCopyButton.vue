@@ -2,11 +2,11 @@
 import type { PrimitiveProps } from "reka-ui"
 
 import type { HTMLAttributes } from "vue"
-import type { ButtonVariants } from '@/components/ui/button'
+import type { ButtonVariants } from '@/shared/components/button'
 import { CheckIcon, CopyIcon } from "@lucide/vue"
 import { useClipboard } from "@vueuse/core"
 import { cn } from "cn"
-import { Button } from '@/components/ui/button'
+import { Button } from '@/shared/components/button'
 
 defineOptions({ inheritAttrs: false })
 

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { HTMLAttributes } from "vue"
 import { cn } from "cn"
-import { Label } from '@/components/ui/label'
+import { Label } from '@/shared/components/label'
 
 const props = defineProps<{
   class?: HTMLAttributes["class"]

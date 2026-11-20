@@ -6,7 +6,7 @@ import { reactiveOmit } from "@vueuse/core"
 import { cn } from "cn"
 import { ToggleGroupItem, useForwardProps } from "reka-ui"
 import { inject } from "vue"
-import { toggleVariants } from '@/components/ui/toggle'
+import { toggleVariants } from '@/shared/components/toggle'
 
 type ToggleGroupVariants = VariantProps<typeof toggleVariants> & {
   spacing?: number

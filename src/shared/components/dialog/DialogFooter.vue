@@ -2,7 +2,7 @@
 import type { HTMLAttributes } from "vue"
 import { cn } from "cn"
 import { DialogClose } from "reka-ui"
-import { Button } from '@/components/ui/button'
+import { Button } from '@/shared/components/button'
 
 const props = withDefaults(defineProps<{
   class?: HTMLAttributes["class"]
