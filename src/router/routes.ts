@@ -13,6 +13,11 @@ const routes: RouteRecordRaw[] = [
       },
     ],
   },
+  {
+    path: "/editor",
+    name: "editor",
+    component: import("@/modules/resume/pages/Editor.vue"),
+  },
 ];
 
 export default routes;
