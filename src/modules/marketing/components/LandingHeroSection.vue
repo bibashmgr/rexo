@@ -1,7 +1,7 @@
 <script setup lang="ts">
     import { RouterLink } from 'vue-router';
-    import Badge from '@/shared/components/badge/Badge.vue';
-    import Button from '@/shared/components/button/Button.vue';
+    import { Badge } from '@/shared/components/badge';
+    import { Button } from '@/shared/components/button';
 </script>
 
 <template>

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-    import Button from '@/shared/components/button/Button.vue';
+    import { Button } from '@/shared/components/button';
     import { headerNavigationItems } from '../constants/header-navigation-items';
 </script>
 
