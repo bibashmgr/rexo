@@ -1,0 +1,45 @@
+import type { Resume } from "../types/resume";
+
+export const DEFAULT_RESUME: Resume = {
+  personal: {
+    firstName: "",
+    lastName: "",
+    email: "",
+    phone: "",
+    location: {
+      streetAddress: "",
+      city: "",
+      state: "",
+      country: "",
+      postalCode: "",
+    },
+    socials: [],
+    summary: "",
+  },
+  education: [],
+  experience: [],
+  projects: [],
+  skillGroups: [],
+  languages: [],
+  certifications: [],
+  awards: [],
+  customSections: [],
+  settings: {
+    fontFamily: "Inter",
+    fontSize: 14,
+    pageSize: "A4",
+    primaryColor: "#000000",
+    templateId: "TEM_001",
+    sectionOrder: [
+      "personal",
+      "education",
+      "experience",
+      "projects",
+      "skillGroups",
+      "languages",
+      "certifications",
+      "awards",
+    ],
+    visibleSections: ["personal", "education", "experience", "projects"],
+  },
+};
