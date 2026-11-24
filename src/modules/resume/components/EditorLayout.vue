@@ -11,7 +11,7 @@ import EditorPreview from "./EditorPreview.vue";
     <SidebarInset>
       <EditorHeader />
       <main class="py-2 pr-4 pl-4 sm:pl-2">
-        <div class="grid grid-cols-1 items-start gap-4 md:grid-cols-2">
+        <div class="grid grid-cols-1 items-start gap-4 xl:grid-cols-2">
           <slot />
           <EditorPreview />
         </div>

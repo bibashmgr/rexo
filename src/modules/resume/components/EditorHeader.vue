@@ -97,13 +97,6 @@ function resetAll() {
     >
       <div class="flex items-center gap-2">
         <SidebarTrigger />
-        <span
-          class="hidden items-center gap-1.5 text-xs text-muted-foreground sm:flex"
-          title="Changes are saved in this browser automatically"
-        >
-          <CloudCheckIcon class="size-4" />
-          Saved in this browser
-        </span>
       </div>
 
       <div class="flex flex-row items-center gap-2">
