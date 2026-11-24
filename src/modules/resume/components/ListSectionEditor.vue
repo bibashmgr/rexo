@@ -38,6 +38,12 @@ const { resume } = storeToRefs(store);
 const items = computed(() => resume.value[props.sectionKey] as unknown as ListItem<K>[]);
 const open = ref<string[]>([]);
 const pendingDelete = ref<ListItem<K> | null>(null);
+const deleteOpen = ref(false);
+
+function askDelete(item: ListItem<K>) {
+  pendingDelete.value = item;
+  deleteOpen.value = true;
+}
 
 function add() {
   const item = props.createItem();
@@ -76,7 +82,7 @@ function confirmDelete() {
               </span>
             </span>
           </AccordionTrigger>
-          <div class="flex shrink-0 items-center gap-1">
+          <div class="ml-auto flex shrink-0 items-center gap-1">
             <IconButton
               label="Move up"
               :disabled="index === 0"
@@ -94,7 +100,7 @@ function confirmDelete() {
             <IconButton
               label="Delete"
               class="hover:text-destructive"
-              @click="pendingDelete = item"
+              @click="askDelete(item)"
             >
               <Trash2Icon />
             </IconButton>
@@ -114,11 +120,10 @@ function confirmDelete() {
     <EditorSectionNav />
 
     <ConfirmDialog
-      :open="!!pendingDelete"
+      v-model:open="deleteOpen"
       title="Delete this entry?"
       :description="`“${pendingDelete ? itemTitle(pendingDelete) || 'Untitled' : ''}” will be removed from your resume.`"
       confirm-label="Delete"
-      @update:open="(value) => !value && (pendingDelete = null)"
       @confirm="confirmDelete"
     />
   </section>
