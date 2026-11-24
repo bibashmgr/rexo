@@ -1,3 +1,4 @@
+import type { ListSectionKey } from "../constants/editor-sections";
 import type { Award } from "./award";
 import type { Certification } from "./certificate";
 import type { CustomSection } from "./custom-section";
@@ -21,3 +22,7 @@ export type Resume = {
   customSections: CustomSection[];
   settings: Settings;
 };
+
+/** Item type held by each list section, e.g. ListItem<"education"> = Education. */
+export type ListItemMap = { [K in ListSectionKey]: Resume[K][number] };
+export type ListItem<K extends ListSectionKey> = ListItemMap[K];

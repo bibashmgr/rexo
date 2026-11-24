@@ -1,5 +1,5 @@
 export const SKILL_LEVELS = {
-  BEGINEER: "begineer",
+  BEGINNER: "beginner",
   INTERMEDIATE: "intermediate",
   ADVANCED: "advanced",
   EXPERT: "expert",

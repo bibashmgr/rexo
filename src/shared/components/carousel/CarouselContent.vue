@@ -14,7 +14,7 @@ const { carouselRef, orientation } = useCarousel()
 
 <template>
   <div
-    ref="carouselRef"
+    :ref="(el) => (carouselRef = el as HTMLElement)"
     data-slot="carousel-content"
     class="overflow-hidden"
   >

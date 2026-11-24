@@ -5,7 +5,7 @@ type FooterNavigationItem = {
 
 export const footerNavigationItems: FooterNavigationItem[] = [
   {
-    title: "Policy",
+    title: "Privacy",
     path: "/privacy-policy",
   },
   {
