@@ -80,9 +80,7 @@ export const resumeSchema = z.object({
       z.object({
         id,
         name: str,
-        skills: z
-          .array(z.object({ id, name: str, level: z.nativeEnum(SKILL_LEVELS) }))
-          .default([]),
+        skills: z.array(z.object({ id, name: str, level: z.nativeEnum(SKILL_LEVELS) })).default([]),
       }),
     )
     .default([]),

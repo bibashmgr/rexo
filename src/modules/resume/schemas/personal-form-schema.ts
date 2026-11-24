@@ -6,9 +6,7 @@ export const personalFormSchema = z.object({
   firstName: z.string(),
   lastName: z.string(),
   email: optionalEmail,
-  phone: z
-    .string()
-    .regex(/^[+\d\s().-]*$/, "Use digits, spaces and + ( ) - only"),
+  phone: z.string().regex(/^[+\d\s().-]*$/, "Use digits, spaces and + ( ) - only"),
   location: z.object({
     streetAddress: z.string(),
     city: z.string(),

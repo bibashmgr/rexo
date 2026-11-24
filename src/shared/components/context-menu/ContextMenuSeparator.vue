@@ -1,15 +1,13 @@
 <script setup lang="ts">
-import type { ContextMenuSeparatorProps } from "reka-ui"
-import type { HTMLAttributes } from "vue"
-import { reactiveOmit } from "@vueuse/core"
-import { cn } from "cn"
-import {
-  ContextMenuSeparator,
-} from "reka-ui"
+import type { ContextMenuSeparatorProps } from "reka-ui";
+import type { HTMLAttributes } from "vue";
+import { reactiveOmit } from "@vueuse/core";
+import { cn } from "cn";
+import { ContextMenuSeparator } from "reka-ui";
 
-const props = defineProps<ContextMenuSeparatorProps & { class?: HTMLAttributes["class"] }>()
+const props = defineProps<ContextMenuSeparatorProps & { class?: HTMLAttributes["class"] }>();
 
-const delegatedProps = reactiveOmit(props, "class")
+const delegatedProps = reactiveOmit(props, "class");
 </script>
 
 <template>

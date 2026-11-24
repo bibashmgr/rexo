@@ -69,7 +69,8 @@ export const SAMPLE_RESUME: Resume = {
       url: "https://github.com/sitagurung/yatra",
       startDate: "2023-01",
       endDate: "2023-08",
-      description: "Offline-first trekking planner for Annapurna and Everest region trails, with 2k monthly users, built with Vue and IndexedDB",
+      description:
+        "Offline-first trekking planner for Annapurna and Everest region trails, with 2k monthly users, built with Vue and IndexedDB",
     },
   ],
   skillGroups: [
@@ -99,7 +100,14 @@ export const SAMPLE_RESUME: Resume = {
   settings: {
     ...DEFAULT_RESUME.settings,
     primaryColor: "#1e3a8a",
-    visibleSections: ["personal", "experience", "education", "projects", "skillGroups", "languages"],
+    visibleSections: [
+      "personal",
+      "experience",
+      "education",
+      "projects",
+      "skillGroups",
+      "languages",
+    ],
     sectionOrder: [
       "personal",
       "experience",

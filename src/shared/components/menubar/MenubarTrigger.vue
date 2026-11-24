@@ -1,15 +1,15 @@
 <script setup lang="ts">
-import type { MenubarTriggerProps } from "reka-ui"
-import type { HTMLAttributes } from "vue"
-import { reactiveOmit } from "@vueuse/core"
-import { cn } from "cn"
-import { MenubarTrigger, useForwardProps } from "reka-ui"
+import type { MenubarTriggerProps } from "reka-ui";
+import type { HTMLAttributes } from "vue";
+import { reactiveOmit } from "@vueuse/core";
+import { cn } from "cn";
+import { MenubarTrigger, useForwardProps } from "reka-ui";
 
-const props = defineProps<MenubarTriggerProps & { class?: HTMLAttributes["class"] }>()
+const props = defineProps<MenubarTriggerProps & { class?: HTMLAttributes["class"] }>();
 
-const delegatedProps = reactiveOmit(props, "class")
+const delegatedProps = reactiveOmit(props, "class");
 
-const forwardedProps = useForwardProps(delegatedProps)
+const forwardedProps = useForwardProps(delegatedProps);
 </script>
 
 <template>

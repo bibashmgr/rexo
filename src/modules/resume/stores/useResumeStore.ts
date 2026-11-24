@@ -103,7 +103,13 @@ export const useResumeStore = defineStore(
 
     function moveItem(key: ListSectionKey, id: string, direction: MoveDirection): void {
       const items = list(key);
-      if (moveInArray(items, items.findIndex((entry) => entry.id === id), direction)) {
+      if (
+        moveInArray(
+          items,
+          items.findIndex((entry) => entry.id === id),
+          direction,
+        )
+      ) {
         syncOrder(items);
       }
     }

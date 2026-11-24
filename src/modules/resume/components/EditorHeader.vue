@@ -2,14 +2,7 @@
 import { ref, useTemplateRef } from "vue";
 import { storeToRefs } from "pinia";
 import { toast } from "vue-sonner";
-import {
-  CloudCheckIcon,
-  DownloadIcon,
-  EllipsisIcon,
-  FileJsonIcon,
-  RotateCcwIcon,
-  UploadIcon,
-} from "@lucide/vue";
+import { DownloadIcon, EllipsisIcon, FileJsonIcon, RotateCcwIcon, UploadIcon } from "@lucide/vue";
 
 import { Button } from "@/shared/components/button";
 import { SidebarTrigger } from "@/shared/components/sidebar";

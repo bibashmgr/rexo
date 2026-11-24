@@ -14,7 +14,13 @@ import { joinNonEmpty } from "../../utils/format";
     empty-text="No skill groups added yet."
     :create-item="createSkillGroup"
     :item-title="(item) => item.name"
-    :item-subtitle="(item) => joinNonEmpty(item.skills.map((skill) => skill.name), ', ')"
+    :item-subtitle="
+      (item) =>
+        joinNonEmpty(
+          item.skills.map((skill) => skill.name),
+          ', ',
+        )
+    "
   >
     <template #item="{ item }">
       <SkillGroupItemForm :item="item" />

@@ -9,7 +9,14 @@ import { personalFormSchema } from "../../schemas/personal-form-schema";
 import { useSyncedForm } from "../../composables/useSyncedForm";
 import { useResumeStore } from "../../stores/useResumeStore";
 import { DEFAULT_PERSONAL } from "../../constants/default-resume";
-import { Field, FieldDescription, FieldError, FieldLabel, FieldSet, FieldLegend } from "@/shared/components/field";
+import {
+  Field,
+  FieldDescription,
+  FieldError,
+  FieldLabel,
+  FieldSet,
+  FieldLegend,
+} from "@/shared/components/field";
 import {
   TagsInput,
   TagsInputInput,
@@ -64,10 +71,18 @@ function normalizeLinks(links: unknown[]): string[] {
 
       <FieldSet class="gap-4">
         <FieldLegend variant="label">Location</FieldLegend>
-        <TextField name="location.streetAddress" label="Street address" placeholder="e.g. Baneshwor" />
+        <TextField
+          name="location.streetAddress"
+          label="Street address"
+          placeholder="e.g. Baneshwor"
+        />
         <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
           <TextField name="location.city" label="City" placeholder="e.g. Kathmandu" />
-          <TextField name="location.state" label="State / Province" placeholder="e.g. Bagmati Province" />
+          <TextField
+            name="location.state"
+            label="State / Province"
+            placeholder="e.g. Bagmati Province"
+          />
           <TextField name="location.country" label="Country" placeholder="e.g. Nepal" />
           <TextField name="location.postalCode" label="Postal code" placeholder="e.g. 44600" />
         </div>
@@ -85,9 +100,14 @@ function normalizeLinks(links: unknown[]): string[] {
               <TagsInputItemText />
               <TagsInputItemDelete />
             </TagsInputItem>
-            <TagsInputInput :id="socialsId" placeholder="linkedin.com/in/ramshah, then press Enter" />
+            <TagsInputInput
+              :id="socialsId"
+              placeholder="linkedin.com/in/ramshah, then press Enter"
+            />
           </TagsInput>
-          <FieldDescription>LinkedIn, GitHub, portfolio… Press Enter after each one.</FieldDescription>
+          <FieldDescription
+            >LinkedIn, GitHub, portfolio… Press Enter after each one.</FieldDescription
+          >
           <FieldError v-if="socialErrors.length" :errors="socialErrors" />
         </Field>
       </VeeField>

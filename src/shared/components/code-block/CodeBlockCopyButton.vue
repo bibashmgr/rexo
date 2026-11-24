@@ -1,27 +1,32 @@
 <script setup lang="ts">
-import type { PrimitiveProps } from "reka-ui"
+import type { PrimitiveProps } from "reka-ui";
 
-import type { HTMLAttributes } from "vue"
-import type { ButtonVariants } from '@/shared/components/button'
-import { CheckIcon, CopyIcon } from "@lucide/vue"
-import { useClipboard } from "@vueuse/core"
-import { cn } from "cn"
-import { Button } from '@/shared/components/button'
+import type { HTMLAttributes } from "vue";
+import type { ButtonVariants } from "@/shared/components/button";
+import { CheckIcon, CopyIcon } from "@lucide/vue";
+import { useClipboard } from "@vueuse/core";
+import { cn } from "cn";
+import { Button } from "@/shared/components/button";
 
-defineOptions({ inheritAttrs: false })
+defineOptions({ inheritAttrs: false });
 
-const props = withDefaults(defineProps<PrimitiveProps & {
-  value: string
-  variant?: ButtonVariants["variant"]
-  size?: ButtonVariants["size"]
-  class?: HTMLAttributes["class"]
-}>(), {
-  as: "button",
-  variant: "ghost",
-  size: "icon-xs",
-})
+const props = withDefaults(
+  defineProps<
+    PrimitiveProps & {
+      value: string;
+      variant?: ButtonVariants["variant"];
+      size?: ButtonVariants["size"];
+      class?: HTMLAttributes["class"];
+    }
+  >(),
+  {
+    as: "button",
+    variant: "ghost",
+    size: "icon-xs",
+  },
+);
 
-const { copy, copied } = useClipboard({ copiedDuring: 2000, legacy: true })
+const { copy, copied } = useClipboard({ copiedDuring: 2000, legacy: true });
 </script>
 
 <template>

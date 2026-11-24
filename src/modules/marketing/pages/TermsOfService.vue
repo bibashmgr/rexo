@@ -9,8 +9,8 @@ import LegalPage from "../components/LegalPage.vue";
 
     <h2>Free to use</h2>
     <p>
-      REXO is free. You may use the resumes you create for any personal or professional purpose,
-      and you own the content you write.
+      REXO is free. You may use the resumes you create for any personal or professional purpose, and
+      you own the content you write.
     </p>
 
     <h2>Your responsibility</h2>

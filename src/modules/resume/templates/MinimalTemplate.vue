@@ -35,12 +35,7 @@ const view = useResumeView(() => props.resume);
       </div>
 
       <template v-if="section.kind === 'entries'">
-        <div
-          v-for="entry in section.entries"
-          :key="entry.id"
-          class="mt-[0.45em]"
-          data-pdf-block
-        >
+        <div v-for="entry in section.entries" :key="entry.id" class="mt-[0.45em]" data-pdf-block>
           <div class="flex items-baseline justify-between gap-[1em]">
             <p>
               <span class="font-semibold">{{ entry.title }}</span>

@@ -73,7 +73,9 @@ function confirmDelete() {
         <div class="flex items-center gap-2 px-4">
           <AccordionTrigger class="min-w-0 flex-1 hover:no-underline">
             <span class="flex min-w-0 flex-col">
-              <span class="truncate font-medium w-28 sm:w-auto">{{ itemTitle(item) || "Untitled" }}</span>
+              <span class="truncate font-medium w-28 sm:w-auto">{{
+                itemTitle(item) || "Untitled"
+              }}</span>
               <span
                 v-if="itemSubtitle && itemSubtitle(item)"
                 class="truncate text-xs font-normal text-muted-foreground w-28 sm:w-auto"
@@ -97,11 +99,7 @@ function confirmDelete() {
             >
               <ArrowDownIcon />
             </IconButton>
-            <IconButton
-              label="Delete"
-              class="hover:text-destructive"
-              @click="askDelete(item)"
-            >
+            <IconButton label="Delete" class="hover:text-destructive" @click="askDelete(item)">
               <Trash2Icon />
             </IconButton>
           </div>

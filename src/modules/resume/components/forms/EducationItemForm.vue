@@ -18,7 +18,11 @@ const form = useSyncedForm(educationFormSchema, props.item, (values) =>
     <TextField name="institution" label="Institution" placeholder="e.g. Tribhuvan University" />
     <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
       <TextField name="degree" label="Degree" placeholder="e.g. Bachelor of Engineering" />
-      <TextField name="fieldOfStudy" label="Field of study" placeholder="e.g. Computer Engineering" />
+      <TextField
+        name="fieldOfStudy"
+        label="Field of study"
+        placeholder="e.g. Computer Engineering"
+      />
     </div>
     <DateRangeFields
       ongoing-name="currentlyStudying"

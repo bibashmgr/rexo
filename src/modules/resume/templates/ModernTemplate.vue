@@ -62,12 +62,7 @@ const contactIcons: Record<ContactItem["kind"], typeof MailIcon> = {
         </h2>
 
         <template v-if="section.kind === 'skills'">
-          <div
-            v-for="group in section.groups"
-            :key="group.id"
-            class="mb-[0.7em]"
-            data-pdf-block
-          >
+          <div v-for="group in section.groups" :key="group.id" class="mb-[0.7em]" data-pdf-block>
             <p v-if="group.name" class="font-semibold">{{ group.name }}</p>
             <ul class="mt-[0.2em] flex flex-col gap-[0.1em]">
               <li
@@ -82,7 +77,11 @@ const contactIcons: Record<ContactItem["kind"], typeof MailIcon> = {
           </div>
         </template>
 
-        <ul v-else-if="section.kind === 'languages'" class="flex flex-col gap-[0.2em]" data-pdf-block>
+        <ul
+          v-else-if="section.kind === 'languages'"
+          class="flex flex-col gap-[0.2em]"
+          data-pdf-block
+        >
           <li
             v-for="language in section.languages"
             :key="language.id"

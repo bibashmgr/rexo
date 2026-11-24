@@ -33,7 +33,11 @@ const { fields, push, remove } = useFieldArray<Skill>("skills");
         class="grid grid-cols-[1fr_8.5rem_auto] items-start gap-2"
       >
         <TextField :name="`skills[${index}].name`" label="Skill" placeholder="e.g. TypeScript" />
-        <SelectField :name="`skills[${index}].level`" label="Level" :options="SKILL_LEVEL_OPTIONS" />
+        <SelectField
+          :name="`skills[${index}].level`"
+          label="Level"
+          :options="SKILL_LEVEL_OPTIONS"
+        />
         <IconButton label="Remove skill" class="mt-8" @click="remove(index)">
           <XIcon />
         </IconButton>

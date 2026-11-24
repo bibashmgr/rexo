@@ -1,15 +1,15 @@
 <script setup lang="ts">
-import type { WithClassAsProps } from "./interface"
-import { cn } from "cn"
-import { useCarousel } from "./useCarousel"
+import type { WithClassAsProps } from "./interface";
+import { cn } from "cn";
+import { useCarousel } from "./useCarousel";
 
 defineOptions({
   inheritAttrs: false,
-})
+});
 
-const props = defineProps<WithClassAsProps>()
+const props = defineProps<WithClassAsProps>();
 
-const { carouselRef, orientation } = useCarousel()
+const { carouselRef, orientation } = useCarousel();
 </script>
 
 <template>
@@ -19,12 +19,7 @@ const { carouselRef, orientation } = useCarousel()
     class="overflow-hidden"
   >
     <div
-      :class="
-        cn(
-          'flex',
-          orientation === 'horizontal' ? '-ml-4' : '-mt-4 flex-col',
-          props.class,
-        )"
+      :class="cn('flex', orientation === 'horizontal' ? '-ml-4' : '-mt-4 flex-col', props.class)"
       v-bind="$attrs"
     >
       <slot />

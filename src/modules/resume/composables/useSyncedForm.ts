@@ -18,11 +18,9 @@ export function useSyncedForm<S extends ZodTypeAny>(
     initialValues: JSON.parse(JSON.stringify(initialValues)),
   });
 
-  watch(
-    form.values,
-    (values) => onChange(JSON.parse(JSON.stringify(values)) as ZodInfer<S>),
-    { deep: true },
-  );
+  watch(form.values, (values) => onChange(JSON.parse(JSON.stringify(values)) as ZodInfer<S>), {
+    deep: true,
+  });
 
   return form;
 }

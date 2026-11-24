@@ -19,7 +19,12 @@ useSyncedForm(projectFormSchema, props.item, (values) =>
       <TextField name="name" label="Project name" placeholder="e.g. Hamro Bazaar app" />
       <TextField name="role" label="Role" placeholder="e.g. Creator, Maintainer" />
     </div>
-    <TextField name="url" label="Link" type="url" placeholder="https://github.com/ramshah/project" />
+    <TextField
+      name="url"
+      label="Link"
+      type="url"
+      placeholder="https://github.com/ramshah/project"
+    />
     <DateRangeFields />
     <TextField
       name="description"

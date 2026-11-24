@@ -1,17 +1,22 @@
 <script setup lang="ts">
-import type { PrimitiveProps } from "reka-ui"
-import type { HTMLAttributes } from "vue"
-import { cn } from "cn"
-import { Primitive } from "reka-ui"
-import { injectQuestionnaireItemContext } from "./useQuestionnaire"
+import type { PrimitiveProps } from "reka-ui";
+import type { HTMLAttributes } from "vue";
+import { cn } from "cn";
+import { Primitive } from "reka-ui";
+import { injectQuestionnaireItemContext } from "./useQuestionnaire";
 
-const props = withDefaults(defineProps<PrimitiveProps & {
-  class?: HTMLAttributes["class"]
-}>(), {
-  as: "div",
-})
+const props = withDefaults(
+  defineProps<
+    PrimitiveProps & {
+      class?: HTMLAttributes["class"];
+    }
+  >(),
+  {
+    as: "div",
+  },
+);
 
-const item = injectQuestionnaireItemContext()
+const item = injectQuestionnaireItemContext();
 </script>
 
 <template>

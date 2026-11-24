@@ -1,16 +1,16 @@
 <script setup lang="ts">
-import type { CollapsibleRootEmits, CollapsibleRootProps } from "reka-ui"
-import type { HTMLAttributes } from "vue"
-import { reactiveOmit } from "@vueuse/core"
-import { cn } from "cn"
-import { useForwardPropsEmits } from "reka-ui"
-import { Collapsible } from '@/shared/components/collapsible'
+import type { CollapsibleRootEmits, CollapsibleRootProps } from "reka-ui";
+import type { HTMLAttributes } from "vue";
+import { reactiveOmit } from "@vueuse/core";
+import { cn } from "cn";
+import { useForwardPropsEmits } from "reka-ui";
+import { Collapsible } from "@/shared/components/collapsible";
 
-const props = defineProps<CollapsibleRootProps & { class?: HTMLAttributes["class"] }>()
-const emits = defineEmits<CollapsibleRootEmits>()
+const props = defineProps<CollapsibleRootProps & { class?: HTMLAttributes["class"] }>();
+const emits = defineEmits<CollapsibleRootEmits>();
 
-const delegatedProps = reactiveOmit(props, "class")
-const forwarded = useForwardPropsEmits(delegatedProps, emits)
+const delegatedProps = reactiveOmit(props, "class");
+const forwarded = useForwardPropsEmits(delegatedProps, emits);
 </script>
 
 <template>

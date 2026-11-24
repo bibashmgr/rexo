@@ -19,11 +19,6 @@ useSyncedForm(certificationFormSchema, props.item, (values) =>
       <TextField name="issuer" label="Issuer" placeholder="e.g. Kathmandu University" />
       <TextField name="issueDate" label="Issue date" type="month" />
     </div>
-    <TextField
-      name="credentialUrl"
-      label="Credential URL"
-      type="url"
-      placeholder="https://…"
-    />
+    <TextField name="credentialUrl" label="Credential URL" type="url" placeholder="https://…" />
   </form>
 </template>

@@ -11,7 +11,11 @@ import {
   toBullets,
 } from "../utils/format";
 
-export type ContactItem = { kind: "email" | "phone" | "location" | "link"; label: string; href?: string };
+export type ContactItem = {
+  kind: "email" | "phone" | "location" | "link";
+  label: string;
+  href?: string;
+};
 
 export type Entry = {
   id: string;

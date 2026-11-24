@@ -1,19 +1,19 @@
 <script setup lang="ts">
-import type { PrimitiveProps } from "reka-ui"
-import type { HTMLAttributes } from "vue"
-import type { ButtonVariants } from "../button/index.ts"
-import Button from "../button/Button.vue"
+import type { PrimitiveProps } from "reka-ui";
+import type { HTMLAttributes } from "vue";
+import type { ButtonVariants } from "../button/index.ts";
+import Button from "../button/Button.vue";
 
 interface Props extends PrimitiveProps {
-  class?: HTMLAttributes["class"]
-  variant?: ButtonVariants["variant"]
-  size?: ButtonVariants["size"]
+  class?: HTMLAttributes["class"];
+  variant?: ButtonVariants["variant"];
+  size?: ButtonVariants["size"];
 }
 
 const props = withDefaults(defineProps<Props>(), {
   variant: "ghost",
   size: "icon-xs",
-})
+});
 </script>
 
 <template>

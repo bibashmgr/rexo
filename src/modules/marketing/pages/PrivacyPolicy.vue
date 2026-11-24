@@ -6,8 +6,8 @@ import LegalPage from "../components/LegalPage.vue";
 <template>
   <LegalPage title="Privacy policy" updated="November 24, 2026">
     <p>
-      REXO is built so that your resume stays yours. There are no accounts and we don't run a
-      server that stores what you type.
+      REXO is built so that your resume stays yours. There are no accounts and we don't run a server
+      that stores what you type.
     </p>
 
     <h2>What we store</h2>

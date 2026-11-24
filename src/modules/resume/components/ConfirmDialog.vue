@@ -12,10 +12,9 @@ import { Button } from "@/shared/components/button";
 
 const open = defineModel<boolean>("open", { required: true });
 
-withDefaults(
-  defineProps<{ title: string; description: string; confirmLabel?: string }>(),
-  { confirmLabel: "Confirm" },
-);
+withDefaults(defineProps<{ title: string; description: string; confirmLabel?: string }>(), {
+  confirmLabel: "Confirm",
+});
 
 const emit = defineEmits<{ confirm: [] }>();
 

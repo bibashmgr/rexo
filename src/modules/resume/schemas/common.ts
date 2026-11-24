@@ -14,9 +14,7 @@ export const optionalUrl = z
   .or(z.literal(""));
 
 /** "YYYY-MM" from <input type="month">, or empty. */
-export const monthString = z
-  .string()
-  .regex(/^(\d{4}-\d{2})?$/, "Use the format YYYY-MM");
+export const monthString = z.string().regex(/^(\d{4}-\d{2})?$/, "Use the format YYYY-MM");
 
 export const requiredText = (label: string) => z.string().trim().min(1, `${label} is required`);
 

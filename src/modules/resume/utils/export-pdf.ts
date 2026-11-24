@@ -73,7 +73,12 @@ export async function exportResumePdf(source: HTMLElement, options: ExportOption
 
 export function resumeFileName(firstName: string, lastName: string, extension: string): string {
   const base = [firstName, lastName]
-    .map((part) => part.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-"))
+    .map((part) =>
+      part
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-"),
+    )
     .filter(Boolean)
     .join("-");
   return `${base ? `${base}-resume` : "resume"}.${extension}`;
