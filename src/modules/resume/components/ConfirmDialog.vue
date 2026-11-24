@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import {
   AlertDialog,
-  AlertDialogAction,
   AlertDialogCancel,
   AlertDialogContent,
   AlertDialogDescription,
@@ -9,7 +8,7 @@ import {
   AlertDialogHeader,
   AlertDialogTitle,
 } from "@/shared/components/alert-dialog";
-import { buttonVariants } from "@/shared/components/button";
+import { Button } from "@/shared/components/button";
 
 const open = defineModel<boolean>("open", { required: true });
 
@@ -19,6 +18,15 @@ withDefaults(
 );
 
 const emit = defineEmits<{ confirm: [] }>();
+
+/**
+ * Confirm first, then close. (reka's AlertDialogAction closes the dialog before a click
+ * handler on it runs, so callers that clear state on close would see it already gone.)
+ */
+function confirm() {
+  emit("confirm");
+  open.value = false;
+}
 </script>
 
 <template>
@@ -30,12 +38,9 @@ const emit = defineEmits<{ confirm: [] }>();
       </AlertDialogHeader>
       <AlertDialogFooter>
         <AlertDialogCancel>Cancel</AlertDialogCancel>
-        <AlertDialogAction
-          :class="buttonVariants({ variant: 'destructive' })"
-          @click="emit('confirm')"
-        >
+        <Button type="button" variant="destructive" @click="confirm">
           {{ confirmLabel }}
-        </AlertDialogAction>
+        </Button>
       </AlertDialogFooter>
     </AlertDialogContent>
   </AlertDialog>
