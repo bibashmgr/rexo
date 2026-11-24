@@ -2,13 +2,9 @@
 import { computed } from "vue";
 import { storeToRefs } from "pinia";
 import { RouterLink } from "vue-router";
-import {
-  EyeOffIcon,
-  GalleryVerticalEndIcon,
-  LayoutTemplateIcon,
-  SettingsIcon,
-} from "@lucide/vue";
+import { EyeOffIcon, LayoutTemplateIcon, SettingsIcon } from "@lucide/vue";
 
+import logo from "@/assets/logo.png";
 import {
   Sidebar,
   SidebarContent,
@@ -49,10 +45,8 @@ function select(tab: EditorTab) {
         <SidebarMenuItem>
           <SidebarMenuButton size="lg" as-child>
             <RouterLink to="/">
-              <div
-                class="flex aspect-square size-8 items-center justify-center rounded-lg bg-sidebar-primary text-sidebar-primary-foreground"
-              >
-                <GalleryVerticalEndIcon class="size-4" />
+              <div class="flex aspect-square size-8 items-center justify-center">
+                <img :src="logo" alt="" class="size-7 object-contain" />
               </div>
               <div class="grid flex-1 text-left text-sm leading-tight">
                 <span class="truncate font-semibold">REXO</span>

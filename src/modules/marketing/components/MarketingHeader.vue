@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { RouterLink } from "vue-router";
 
+import logo from "@/assets/logo.png";
 import { Button } from "@/shared/components/button";
 import { headerNavigationItems } from "../constants/header-navigation-items";
 </script>
@@ -8,7 +9,10 @@ import { headerNavigationItems } from "../constants/header-navigation-items";
 <template>
   <header class="px-6">
     <nav class="container mx-auto flex h-16 w-full flex-row items-center justify-between gap-4">
-      <RouterLink to="/" class="text-xl font-bold">REXO</RouterLink>
+      <RouterLink to="/" class="flex items-center gap-2 text-xl font-bold">
+        <img :src="logo" alt="" class="size-7 object-contain" />
+        REXO
+      </RouterLink>
 
       <ul class="flex flex-row items-center gap-4 sm:gap-6">
         <li
