@@ -1,21 +1,8 @@
 # Rexo
 
-**Build your resume. Own your data. Keep it simple.**
+A personal project built to learn and explore Vue 3, TypeScript, and modern frontend development.
 
-Rexo is a modern, local-first resume builder designed to help you create, customize, and export professional resumes with ease. No complicated setup. No unnecessary distractions. Just a simple and intuitive way to build a resume that represents you.
-
-**[Live Demo](https://rexooo.netlify.app/)**
-
----
-
-## ✨ Features
-
-- **Local-first:** Keep your resume data locally rather than relying on a remote backend.
-- **Easy Resume Building:** Create and manage your resume through an intuitive interface.
-- **Customization:** Organize and customize your resume content to suit your needs.
-- **PDF Export:** Export your resume as a PDF document.
-- **Modern UI:** A clean, responsive interface designed for a smooth experience.
-- **Privacy-focused:** Your resume data stays under your control.
+Rexo is a resume builder application developed as a hands-on learning project. The goal was to gain practical experience with Vue's Composition API, component-based architecture, state management, form handling, and other modern frontend development concepts.
 
 ---
 
@@ -93,28 +80,3 @@ Follow these steps to run Rexo locally.
 Try Rexo here:
 
 **https://rexooo.netlify.app/**
-
----
-
-## 🤝 Contributing
-
-Contributions, suggestions, and bug reports are welcome!
-
-If you have an idea to improve Rexo:
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Make your changes.
-4. Submit a pull request.
-
----
-
-## 📄 License
-
-License information will be added once the project license is defined.
-
----
-
-<p align="center">
-  Made with ❤️ using Vue 3 and TypeScript
-</p>
