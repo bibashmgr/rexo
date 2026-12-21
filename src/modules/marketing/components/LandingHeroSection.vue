@@ -6,7 +6,7 @@ import HeroResumeStack from "./HeroResumeStack.vue";
 </script>
 
 <template>
-  <section>
+  <section class="min-h-[calc(100dvh-4rem)]">
     <div class="container mx-auto w-full px-6 pt-16 flex flex-col justify-center items-center">
       <div class="max-w-2xl flex flex-col justify-center items-center gap-6">
         <Badge variant="outline"> 💸 Free resume builder · No paywall </Badge>
