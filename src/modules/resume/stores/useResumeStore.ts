@@ -5,6 +5,7 @@ import type { ListItem, Resume } from "../types/resume";
 import type { Settings } from "../types/settings";
 import type { EditorTab, ListSectionKey, SectionKey } from "../constants/editor-sections";
 import { DEFAULT_RESUME } from "../constants/default-resume";
+import { SAMPLE_RESUME } from "../constants/sample-resume";
 import { resumeSchema } from "../schemas/resume-schema";
 
 export type MoveDirection = -1 | 1;
@@ -27,7 +28,9 @@ export const useResumeStore = defineStore(
   "resume",
   () => {
     const activeTab = ref<EditorTab>("personal");
-    const resume = ref<Resume>(structuredClone(DEFAULT_RESUME));
+    // First-time visitors start from sample content so the preview isn't blank; a saved resume
+    // replaces this on hydrate, and resets still clear to DEFAULT_RESUME.
+    const resume = ref<Resume>(structuredClone(SAMPLE_RESUME));
     /**
      * Bumped whenever the resume is replaced from outside the forms (reset, import), so the
      * editor can remount its forms with fresh initial values. Not persisted.

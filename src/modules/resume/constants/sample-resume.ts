@@ -1,7 +1,7 @@
-import type { Resume } from "@/modules/resume/types/resume";
-import { DEFAULT_RESUME } from "@/modules/resume/constants/default-resume";
+import type { Resume } from "../types/resume";
+import { DEFAULT_RESUME } from "./default-resume";
 
-/** Fictional resume used to show off the templates on marketing pages. */
+/** Fictional resume used as the editor's first-visit content and to show off the templates on marketing pages. */
 export const SAMPLE_RESUME: Resume = {
   ...DEFAULT_RESUME,
   personal: {

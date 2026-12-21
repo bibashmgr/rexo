@@ -5,7 +5,7 @@ import { Button } from "@/shared/components/button";
 import TemplateThumbnail from "@/modules/resume/components/TemplateThumbnail.vue";
 import { RESUME_TEMPLATES } from "@/modules/resume/constants/templates";
 import { useResumeStore } from "@/modules/resume/stores/useResumeStore";
-import { SAMPLE_RESUME } from "../constants/sample-resume";
+import { SAMPLE_RESUME } from "@/modules/resume/constants/sample-resume";
 
 const router = useRouter();
 const store = useResumeStore();
